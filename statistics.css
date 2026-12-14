@@ -1,0 +1,2 @@
+/* Styles spécifiques à la page des statistiques */
+.chart-panel{max-width:850px}.chart-panel .bar-row{display:grid;grid-template-columns:120px 1fr 25px;align-items:center;gap:12px;margin:18px 0;font-size:11px;color:#687487}.chart-panel .bar-track{height:10px;background:#f0f3f8;border-radius:10px;overflow:hidden}.chart-panel .bar{height:100%;border-radius:10px;background:#1769e8}.chart-panel .bar-1{background:#e9a23b}.chart-panel .bar-2{background:#27ad76}.chart-panel .bar-3{background:#d45b67}
